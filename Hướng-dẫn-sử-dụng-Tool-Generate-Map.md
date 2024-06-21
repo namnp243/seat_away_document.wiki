@@ -56,5 +56,17 @@
 
 
 # Map Seeds Tool
+> Mô tả: Tool này có chức năng thống kê lại số lượng seedID của từng pool và load lại map của seedID đó nhằm check lại seedID đó đảm bảo có win được không, nếu seedID này lỗi (không thể win) thì xóa seedID này khỏi pool
+* Play Game -> Open MapSeedsTool
+     ![image](https://github.com/namnp243/seat_away_document/assets/170741700/68268965-4358-4439-b299-f7f26bc31de2)
+* Tại window MapSeedsTool, chọn loại pool để check, ví dụ ở dưới mình chọn pool: A1_YellowBus_White, thống kê cho thấy pool này đang có 11 seedID trong đó. Nhập số thứ tự của 1 seedID bất kỳ trong pool này để kiểm tra
+     ![image](https://github.com/namnp243/seat_away_document/assets/170741700/daf6e121-47a8-427a-bbaa-d39c6e5b259e)
+* Quay lại cửa sổ game sẽ thấy map được load ra theo seedID vừa nhập vào. Ở cửa sổ MapSeedsTool sẽ thống kê lại thông tin của map -> check lại nếu map này lỗi (không thể win) -> xóa seedID này khỏi button
+     ![image](https://github.com/namnp243/seat_away_document/assets/170741700/2bac66d0-7015-4dd6-b319-79a4cae0fd0a)
 
 
+# Một vài lưu ý:
+* Nên bật song song cả 2 cửa sổ GenerateMapTool và MapSeedsTool để check lại số lượng seedID đã tạo cho từng pool thành công hay chưa
+* Nên phân chia member tạo seedID theo map shape để tránh bị trùng lặp. VD: 1 bạn phụ trách tất cả các shape A1 (A1_YellowBus_White, 1_YellowBus_Green, 1_RedLimousine_White,...), 1 bạn phụ trách tất cả các shape A2,... -> B4
+* Sau khi tạo xong 1 seedID sẽ được lưu vào file json ở path: Assets/Resources/JsonData/MapSeedIDConfigs.json
+* Sau khi hoàn thành phần tạo seedIDs cho game thì mỗi bạn tham gia gửi lại file MapSeedIDConfigs.json cho mình để merge vào thành file hoàn chỉnh
